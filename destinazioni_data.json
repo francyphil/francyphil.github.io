@@ -35,7 +35,7 @@
       -31.9505,
       115.8605
     ],
-    "immagine": "/static/jpeg/destinazioni/Australia_Perth_1924.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Australia_Perth.jpeg",
     "paese": "Australia",
     "citta": "Perth"
   },
@@ -58,6 +58,16 @@
     "immagine": "/static/jpeg/destinazioni/Australia_Victoria.jpeg",
     "paese": "Australia",
     "citta": "Victoria"
+  },
+  {
+    "nome": "Bruxelles",
+    "coords": [
+      50.8503,
+      4.3517
+    ],
+    "immagine": "/static/jpeg/destinazioni/Belgio_Bruxelles.jpeg",
+    "paese": "Belgio",
+    "citta": "Bruxelles"
   },
   {
     "nome": "Sofia",
@@ -145,7 +155,7 @@
       31.2304,
       121.4737
     ],
-    "immagine": "/static/jpeg/destinazioni/Cina_Shanghai.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Cina_Shanghai_1.jpeg",
     "paese": "Cina",
     "citta": "Shanghai"
   },
@@ -155,7 +165,7 @@
       31.2304,
       121.4737
     ],
-    "immagine": "/static/jpeg/destinazioni/Cina_Shanghai_1.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Cina_Shanghai_2.jpeg",
     "paese": "Cina",
     "citta": "Shanghai"
   },
@@ -216,7 +226,7 @@
       27.5069
     ],
     "immagine": "/static/jpeg/destinazioni/CongoBelga_Elisabethville.jpeg",
-    "paese": "CongoBelga",
+    "paese": "Congo Belga",
     "citta": "Elisabethville"
   },
   {
@@ -225,7 +235,7 @@
       31.2001,
       29.9187
     ],
-    "immagine": "/static/jpeg/destinazioni/Egitto_Alessandria 1.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Egitto_Alessandria_1.jpeg",
     "paese": "Egitto",
     "citta": "Alessandria"
   },
@@ -235,7 +245,7 @@
       31.2001,
       29.9187
     ],
-    "immagine": "/static/jpeg/destinazioni/Egitto_Alessandria.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Egitto_Alessandria_2.jpeg",
     "paese": "Egitto",
     "citta": "Alessandria"
   },
@@ -245,7 +255,7 @@
       31.2001,
       29.9187
     ],
-    "immagine": "/static/jpeg/destinazioni/Egitto_Alessandria.png",
+    "immagine": "/static/jpeg/destinazioni/Egitto_Alessandria_3.png",
     "paese": "Egitto",
     "citta": "Alessandria"
   },
@@ -255,7 +265,7 @@
       30.0444,
       31.2357
     ],
-    "immagine": "/static/jpeg/destinazioni/Egitto_Cairo 1.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Egitto_Cairo_1.jpeg",
     "paese": "Egitto",
     "citta": "Cairo"
   },
@@ -265,7 +275,7 @@
       30.0444,
       31.2357
     ],
-    "immagine": "/static/jpeg/destinazioni/Egitto_Cairo 2.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Egitto_Cairo_2.jpeg",
     "paese": "Egitto",
     "citta": "Cairo"
   },
@@ -275,19 +285,19 @@
       30.0444,
       31.2357
     ],
-    "immagine": "/static/jpeg/destinazioni/Egitto_Cairo.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Egitto_Cairo_3.jpeg",
     "paese": "Egitto",
     "citta": "Cairo"
   },
   {
-    "nome": "cairo",
+    "nome": "Cairo",
     "coords": [
       30.0444,
       31.2357
     ],
-    "immagine": "/static/jpeg/destinazioni/Egitto_cairo 3.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Egitto_Cairo_4.jpeg",
     "paese": "Egitto",
-    "citta": "cairo"
+    "citta": "Cairo"
   },
   {
     "nome": "Quito",
@@ -300,16 +310,6 @@
     "citta": "Quito"
   },
   {
-    "nome": "Pääsküla",
-    "coords": [
-      59.437,
-      24.7536
-    ],
-    "immagine": "/static/jpeg/destinazioni/Estonia_ Pääsküla.jpeg",
-    "paese": "Estonia",
-    "citta": "Pääsküla"
-  },
-  {
     "nome": "Parnu",
     "coords": [
       58.3859,
@@ -318,6 +318,16 @@
     "immagine": "/static/jpeg/destinazioni/Estonia_Parnu.jpeg",
     "paese": "Estonia",
     "citta": "Parnu"
+  },
+  {
+    "nome": "Pääsküla",
+    "coords": [
+      59.3561,
+      24.6417
+    ],
+    "immagine": "/static/jpeg/destinazioni/Estonia_Pääsküla.jpeg",
+    "paese": "Estonia",
+    "citta": "Pääsküla"
   },
   {
     "nome": "AddisAbeba",
@@ -330,16 +340,6 @@
     "citta": "AddisAbeba"
   },
   {
-    "nome": "Nummela",
-    "coords": [
-      60.3333,
-      24.3167
-    ],
-    "immagine": "/static/jpeg/destinazioni/Finlandia_ Nummela.jpeg",
-    "paese": "Finlandia",
-    "citta": "Nummela"
-  },
-  {
     "nome": "Hammaslahti",
     "coords": [
       62.4431,
@@ -350,12 +350,22 @@
     "citta": "Hammaslahti"
   },
   {
+    "nome": "Nummela",
+    "coords": [
+      60.3333,
+      24.3167
+    ],
+    "immagine": "/static/jpeg/destinazioni/Finlandia_Nummela.jpeg",
+    "paese": "Finlandia",
+    "citta": "Nummela"
+  },
+  {
     "nome": "Giappone",
     "coords": [
       35.6762,
       139.6503
     ],
-    "immagine": "/static/jpeg/destinazioni/Giappone 1.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Giappone_1.jpeg",
     "paese": "Giappone",
     "citta": null
   },
@@ -365,7 +375,7 @@
       35.6762,
       139.6503
     ],
-    "immagine": "/static/jpeg/destinazioni/Giappone.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Giappone_2.jpeg",
     "paese": "Giappone",
     "citta": null
   },
@@ -375,19 +385,9 @@
       35.6762,
       139.6503
     ],
-    "immagine": "/static/jpeg/destinazioni/Giappone_1930.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Giappone_3.jpeg",
     "paese": "Giappone",
     "citta": null
-  },
-  {
-    "nome": "Kyoto",
-    "coords": [
-      35.0116,
-      135.7681
-    ],
-    "immagine": "/static/jpeg/destinazioni/Giappone_Kyoto.jpeg",
-    "paese": "Giappone",
-    "citta": "Kyoto"
   },
   {
     "nome": "kyoto",
@@ -396,6 +396,16 @@
       135.7681
     ],
     "immagine": "/static/jpeg/destinazioni/Giappone_kyoto_1.jpeg",
+    "paese": "Giappone",
+    "citta": "kyoto"
+  },
+  {
+    "nome": "kyoto",
+    "coords": [
+      35.0116,
+      135.7681
+    ],
+    "immagine": "/static/jpeg/destinazioni/Giappone_kyoto_2.jpeg",
     "paese": "Giappone",
     "citta": "kyoto"
   },
@@ -445,7 +455,7 @@
       19.076,
       72.8777
     ],
-    "immagine": "/static/jpeg/destinazioni/India_Bombay 1.jpeg",
+    "immagine": "/static/jpeg/destinazioni/India_Bombay_1.jpeg",
     "paese": "India",
     "citta": "Bombay"
   },
@@ -455,7 +465,7 @@
       19.076,
       72.8777
     ],
-    "immagine": "/static/jpeg/destinazioni/India_Bombay 2.jpeg",
+    "immagine": "/static/jpeg/destinazioni/India_Bombay_2.jpeg",
     "paese": "India",
     "citta": "Bombay"
   },
@@ -465,7 +475,7 @@
       19.076,
       72.8777
     ],
-    "immagine": "/static/jpeg/destinazioni/India_Bombay.jpeg",
+    "immagine": "/static/jpeg/destinazioni/India_Bombay_3.jpeg",
     "paese": "India",
     "citta": "Bombay"
   },
@@ -475,7 +485,7 @@
       7.8731,
       80.7718
     ],
-    "immagine": "/static/jpeg/destinazioni/India_Ceylon_1921.jpeg",
+    "immagine": "/static/jpeg/destinazioni/India_Ceylon.jpeg",
     "paese": "India",
     "citta": "Ceylon"
   },
@@ -505,7 +515,7 @@
       33.3152,
       44.3661
     ],
-    "immagine": "/static/jpeg/destinazioni/Iraq_Bagdad.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Iraq_Bagdad_1.jpeg",
     "paese": "Iraq",
     "citta": "Bagdad"
   },
@@ -570,24 +580,24 @@
     "citta": "Bengasi"
   },
   {
-    "nome": "vaduz",
+    "nome": "Vaduz",
     "coords": [
       47.141,
       9.5209
     ],
-    "immagine": "/static/jpeg/destinazioni/Liechtenstein_vaduz 2.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Liechtenstein_Vaduz_1.jpeg",
     "paese": "Liechtenstein",
-    "citta": "vaduz"
+    "citta": "Vaduz"
   },
   {
-    "nome": "vaduz",
+    "nome": "Vaduz",
     "coords": [
       47.141,
       9.5209
     ],
-    "immagine": "/static/jpeg/destinazioni/Liechtenstein_vaduz.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Liechtenstein_Vaduz_2.jpeg",
     "paese": "Liechtenstein",
-    "citta": "vaduz"
+    "citta": "Vaduz"
   },
   {
     "nome": "LaValletta",
@@ -600,24 +610,24 @@
     "citta": "LaValletta"
   },
   {
-    "nome": "mexicoDF",
+    "nome": "MexicoDF",
     "coords": [
       19.4326,
       -99.1332
     ],
-    "immagine": "/static/jpeg/destinazioni/Messico_mexicoDF 2.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Messico_MexicoDF_1.jpeg",
     "paese": "Messico",
-    "citta": "mexicoDF"
+    "citta": "MexicoDF"
   },
   {
-    "nome": "mexicoDF",
+    "nome": "MexicoDF",
     "coords": [
       19.4326,
       -99.1332
     ],
-    "immagine": "/static/jpeg/destinazioni/Messico_mexicoDF.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Messico_MexicoDF_2.jpeg",
     "paese": "Messico",
-    "citta": "mexicoDF"
+    "citta": "MexicoDF"
   },
   {
     "nome": "Zinder",
@@ -630,16 +640,6 @@
     "citta": "Zinder"
   },
   {
-    "nome": "Oslo",
-    "coords": [
-      59.9139,
-      10.7522
-    ],
-    "immagine": "/static/jpeg/destinazioni/Norvegia Oslo.jpeg",
-    "paese": "Norvegia",
-    "citta": "Oslo"
-  },
-  {
     "nome": "Kristania",
     "coords": [
       59.9139,
@@ -650,13 +650,23 @@
     "citta": "Kristania"
   },
   {
+    "nome": "Oslo",
+    "coords": [
+      59.9139,
+      10.7522
+    ],
+    "immagine": "/static/jpeg/destinazioni/Norvegia_Oslo.jpeg",
+    "paese": "Norvegia",
+    "citta": "Oslo"
+  },
+  {
     "nome": "Wellington",
     "coords": [
       -41.2865,
       174.7762
     ],
     "immagine": "/static/jpeg/destinazioni/NuovaZelanda_Wellington.jpg",
-    "paese": "NuovaZelanda",
+    "paese": "Nuova Zelanda",
     "citta": "Wellington"
   },
   {
@@ -695,7 +705,7 @@
       32.0853,
       34.7818
     ],
-    "immagine": "/static/jpeg/destinazioni/Palestina_Tel_Aviv_1939.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Palestina_Tel_Aviv.jpeg",
     "paese": "Palestina",
     "citta": "Tel Aviv"
   },
@@ -715,7 +725,7 @@
       -12.0464,
       -77.0428
     ],
-    "immagine": "/static/jpeg/destinazioni/Peru_Lima_1938.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Peru_Lima.jpeg",
     "paese": "Peru",
     "citta": "Lima"
   },
@@ -730,34 +740,34 @@
     "citta": "Porzan"
   },
   {
-    "nome": "di Monaco 1924Montecarlo",
+    "nome": "Principato di Monaco",
     "coords": [
       43.7384,
       7.4246
     ],
-    "immagine": "/static/jpeg/destinazioni/Principato_di_Monaco_1924Montecarlo.jpeg",
-    "paese": "Principato",
-    "citta": "di Monaco 1924Montecarlo"
+    "immagine": "/static/jpeg/destinazioni/PrincipatoDiMonaco_1.jpeg",
+    "paese": "Principato di Monaco",
+    "citta": null
   },
   {
-    "nome": "di Monaco",
+    "nome": "Principato di Monaco",
     "coords": [
       43.7384,
       7.4246
     ],
-    "immagine": "/static/jpeg/destinazioni/Principato_di_Monaco_1934.jpeg",
-    "paese": "Principato",
-    "citta": "di Monaco"
+    "immagine": "/static/jpeg/destinazioni/PrincipatoDiMonaco_2.jpeg",
+    "paese": "Principato di Monaco",
+    "citta": null
   },
   {
-    "nome": "di Monaco",
+    "nome": "Montecarlo",
     "coords": [
       43.7384,
       7.4246
     ],
-    "immagine": "/static/jpeg/destinazioni/Principato_di_Monaco_1937.jpeg",
-    "paese": "Principato",
-    "citta": "di Monaco"
+    "immagine": "/static/jpeg/destinazioni/PrincipatoDiMonaco_Montecarlo.jpeg",
+    "paese": "Principato di Monaco",
+    "citta": "Montecarlo"
   },
   {
     "nome": "Bucarest",
@@ -780,24 +790,24 @@
     "citta": "San Pietroburgo"
   },
   {
-    "nome": "SanMarino",
+    "nome": "San Marino",
     "coords": [
       43.9424,
       12.4578
     ],
-    "immagine": "/static/jpeg/destinazioni/SanMarino.jpeg",
-    "paese": "SanMarino",
+    "immagine": "/static/jpeg/destinazioni/SanMarino_1.jpeg",
+    "paese": "San Marino",
     "citta": null
   },
   {
-    "nome": "Marino",
+    "nome": "San Marino",
     "coords": [
       43.9424,
       12.4578
     ],
-    "immagine": "/static/jpeg/destinazioni/San_Marino.jpeg",
-    "paese": "San",
-    "citta": "Marino"
+    "immagine": "/static/jpeg/destinazioni/SanMarino_2.jpeg",
+    "paese": "San Marino",
+    "citta": null
   },
   {
     "nome": "Dakar",
@@ -805,7 +815,7 @@
       14.6937,
       -17.4441
     ],
-    "immagine": "/static/jpeg/destinazioni/Senegal_Dakar.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Senegal_Dakar_1.jpeg",
     "paese": "Senegal",
     "citta": "Dakar"
   },
@@ -830,14 +840,14 @@
     "citta": "Barcellona"
   },
   {
-    "nome": "CapeTown senza datario",
+    "nome": "CapeTown",
     "coords": [
-      -30.5595,
-      22.9375
+      -33.9249,
+      18.4241
     ],
-    "immagine": "/static/jpeg/destinazioni/SudAfrica_CapeTown_senza_datario 1.jpeg",
-    "paese": "SudAfrica",
-    "citta": "CapeTown senza datario"
+    "immagine": "/static/jpeg/destinazioni/SudAfrica_CapeTown.jpeg",
+    "paese": "Sud Africa",
+    "citta": "CapeTown"
   },
   {
     "nome": "Svezia",
@@ -935,17 +945,7 @@
       41.0082,
       28.9784
     ],
-    "immagine": "/static/jpeg/destinazioni/Turchia_Istanbul 1.jpeg",
-    "paese": "Turchia",
-    "citta": "Istanbul"
-  },
-  {
-    "nome": "Istanbul",
-    "coords": [
-      41.0082,
-      28.9784
-    ],
-    "immagine": "/static/jpeg/destinazioni/Turchia_Istanbul.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Turchia_Istanbul_1.jpeg",
     "paese": "Turchia",
     "citta": "Istanbul"
   },
@@ -956,6 +956,16 @@
       28.9784
     ],
     "immagine": "/static/jpeg/destinazioni/Turchia_Istanbul_2.jpeg",
+    "paese": "Turchia",
+    "citta": "Istanbul"
+  },
+  {
+    "nome": "Istanbul",
+    "coords": [
+      41.0082,
+      28.9784
+    ],
+    "immagine": "/static/jpeg/destinazioni/Turchia_Istanbul_3.jpeg",
     "paese": "Turchia",
     "citta": "Istanbul"
   },
@@ -990,6 +1000,16 @@
     "citta": "Chicago"
   },
   {
+    "nome": "Cleveland",
+    "coords": [
+      41.4993,
+      -81.6944
+    ],
+    "immagine": "/static/jpeg/destinazioni/USA_Cleveland.jpeg",
+    "paese": "USA",
+    "citta": "Cleveland"
+  },
+  {
     "nome": "Easton",
     "coords": [
       40.6884,
@@ -1000,24 +1020,14 @@
     "citta": "Easton"
   },
   {
-    "nome": "NewYork",
+    "nome": "Lowell",
     "coords": [
-      40.7128,
-      -74.006
+      42.6334,
+      -71.3162
     ],
-    "immagine": "/static/jpeg/destinazioni/USA_NewYork 1.jpeg",
+    "immagine": "/static/jpeg/destinazioni/USA_Lowell.jpeg",
     "paese": "USA",
-    "citta": "NewYork"
-  },
-  {
-    "nome": "NewYork",
-    "coords": [
-      40.7128,
-      -74.006
-    ],
-    "immagine": "/static/jpeg/destinazioni/USA_NewYork.jpeg",
-    "paese": "USA",
-    "citta": "NewYork"
+    "citta": "Lowell"
   },
   {
     "nome": "New York",
@@ -1025,7 +1035,27 @@
       40.7128,
       -74.006
     ],
-    "immagine": "/static/jpeg/destinazioni/USA_New_York.jpeg",
+    "immagine": "/static/jpeg/destinazioni/USA_New_York_1.jpeg",
+    "paese": "USA",
+    "citta": "New York"
+  },
+  {
+    "nome": "New York",
+    "coords": [
+      40.7128,
+      -74.006
+    ],
+    "immagine": "/static/jpeg/destinazioni/USA_New_York_2.jpeg",
+    "paese": "USA",
+    "citta": "New York"
+  },
+  {
+    "nome": "New York",
+    "coords": [
+      40.7128,
+      -74.006
+    ],
+    "immagine": "/static/jpeg/destinazioni/USA_New_York_3.jpeg",
     "paese": "USA",
     "citta": "New York"
   },
@@ -1038,6 +1068,16 @@
     "immagine": "/static/jpeg/destinazioni/USA_Newtonville.jpeg",
     "paese": "USA",
     "citta": "Newtonville"
+  },
+  {
+    "nome": "South Bend",
+    "coords": [
+      41.6764,
+      -86.252
+    ],
+    "immagine": "/static/jpeg/destinazioni/USA_South_Bend.jpeg",
+    "paese": "USA",
+    "citta": "South Bend"
   },
   {
     "nome": "Fiume",
@@ -1055,7 +1095,7 @@
       -34.9011,
       -56.1645
     ],
-    "immagine": "/static/jpeg/destinazioni/Uruguay_Montevideo.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Uruguay_Montevideo_1.jpeg",
     "paese": "Uruguay",
     "citta": "Montevideo"
   },
@@ -1075,7 +1115,7 @@
       41.9029,
       12.4534
     ],
-    "immagine": "/static/jpeg/destinazioni/Vaticano.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Vaticano_1.jpeg",
     "paese": "Vaticano",
     "citta": null
   },
@@ -1085,7 +1125,17 @@
       41.9029,
       12.4534
     ],
-    "immagine": "/static/jpeg/destinazioni/Vaticano_1926.jpeg",
+    "immagine": "/static/jpeg/destinazioni/Vaticano_2.jpeg",
+    "paese": "Vaticano",
+    "citta": null
+  },
+  {
+    "nome": "Vaticano",
+    "coords": [
+      41.9029,
+      12.4534
+    ],
+    "immagine": "/static/jpeg/destinazioni/Vaticano_3.jpeg",
     "paese": "Vaticano",
     "citta": null
   },
@@ -1098,15 +1148,5 @@
     "immagine": "/static/jpeg/destinazioni/Yugoslavia_Zagabria.jpeg",
     "paese": "Yugoslavia",
     "citta": "Zagabria"
-  },
-  {
-    "nome": "vaticano3",
-    "coords": [
-      41.9029,
-      12.4534
-    ],
-    "immagine": "/static/jpeg/destinazioni/vaticano3.jpeg",
-    "paese": "vaticano3",
-    "citta": null
   }
 ]

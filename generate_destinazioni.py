@@ -7,7 +7,7 @@ basandosi sulle immagini in static/jpeg/destinazioni
 import os
 import json
 import re
-from pathlib import Path
+import unicodedata
 
 # Database coordinate città principali
 COORDINATE_DB = {
@@ -56,6 +56,7 @@ COORDINATE_DB = {
     'Zagabria': [45.8150, 15.9819],
     'Fiume': [45.3271, 14.4422],
     'Barcellona': [41.3851, 2.1734],
+    'Bruxelles': [50.8503, 4.3517],
     'Estonia': [59.4370, 24.7536],
     'Finlandia': [60.1699, 24.9384],
     'Albania': [41.3275, 19.8187],
@@ -89,8 +90,11 @@ COORDINATE_DB = {
     'NewYork': [40.7128, -74.0060],
     'New_York': [40.7128, -74.0060],
     'Chicago': [41.8781, -87.6298],
+    'Cleveland': [41.4993, -81.6944],
     'Easton': [40.6884, -75.2207],
     'Berkley': [37.8715, -122.2730],
+    'South_Bend': [41.6764, -86.2520],
+    'Lowell': [42.6334, -71.3162],
     'Newtonville': [42.3370, -71.2092],
     'Ontario': [43.6532, -79.3832],
     'Winnipeg': [49.8951, -97.1384],
@@ -131,6 +135,7 @@ COORDINATE_DB = {
     'Svezia': [59.3293, 18.0686],
     'Spagna': [40.4168, -3.7038],
     'Principato_di_Monaco': [43.7384, 7.4246],
+    'PrincipatoDiMonaco': [43.7384, 7.4246],
     'Turchia': [39.9334, 32.8597],
     'Russia': [59.9311, 30.3609],
     'San_Pietroburgo': [59.9311, 30.3609],
@@ -173,18 +178,29 @@ COORDINATE_DB = {
     'Quebec': [46.8139, -71.2082],
 }
 
-# Mappa per lookup case-insensitive
-COORDINATE_DB_LOWER = {k.lower(): v for k, v in COORDINATE_DB.items()}
+def coordinate_key(value):
+    return unicodedata.normalize('NFC', value).casefold()
+
+
+COORDINATE_DB_LOWER = {coordinate_key(k): v for k, v in COORDINATE_DB.items()}
+
+COUNTRY_DISPLAY_NAMES = {
+    'CongoBelga': 'Congo Belga',
+    'NuovaZelanda': 'Nuova Zelanda',
+    'PrincipatoDiMonaco': 'Principato di Monaco',
+    'SanMarino': 'San Marino',
+    'SudAfrica': 'Sud Africa',
+}
 
 # Tipo di destinazione in base alla regione
 def get_tipo_destinazione(paese, citta):
     """Determina il tipo di destinazione"""
     estero_europa = ['Albania', 'Bulgaria', 'Grecia', 'Norvegia', 'Svezia', 'Polonia',
-                     'Principato_di_Monaco', 'Monaco', 'Liechtenstein', 'Ungheria',
+                     'Principato_di_Monaco', 'PrincipatoDiMonaco', 'Monaco', 'Liechtenstein', 'Ungheria',
                      'Yugoslavia', 'Estonia', 'Lettonia', 'Finlandia', 'Spagna']
 
     coloniale = ['Libia', 'Egitto', 'Tunisia', 'Senegal', 'Kenya', 'Nigeria',
-                 'Congo_Belga', 'SudAfrica', 'Togoland']
+                 'Congo_Belga', 'CongoBelga', 'SudAfrica', 'Togoland']
 
     if paese in estero_europa or citta in ['Atene', 'Sofia', 'Oslo', 'Stoccolma']:
         return 'estero_europa'
@@ -194,86 +210,19 @@ def get_tipo_destinazione(paese, citta):
         return 'estero_mondo'
 
 def parse_filename(filename):
-    """Estrae informazioni dal nome del file"""
-    # Rimuovi estensione
-    name = os.path.splitext(filename)[0]
-
-    # Gestisci casi speciali con spazi
-    name = name.replace(' ', '_')
-
-    # Pattern: Paese_Città.ext o Paese.ext
-    parts = name.split('_')
-
-    if len(parts) >= 2:
-        paese = parts[0]
-        # Rimuovi numeri e altre info dalla città
-        citta = re.sub(r'\d+$', '', '_'.join(parts[1:]))
-        citta = citta.strip('_')
-
-        # Casi speciali
-        if citta == '':
-            citta = None
-    else:
-        paese = parts[0]
-        citta = None
-
-    return paese, citta
+    """Legge Paese_Località[_numero].ext oppure Paese[_numero].ext."""
+    name = unicodedata.normalize('NFC', os.path.splitext(filename)[0])
+    name = re.sub(r'_\d+$', '', name)
+    paese, separator, citta = name.partition('_')
+    return paese, citta if separator and citta else None
 
 def get_coordinate(paese, citta):
     """Cerca le coordinate nel database"""
-    # Casi speciali per parsing complesso
-    special_cases = {
-        '1938': 'Iraq',
-        'estonia': 'Estonia',
-        '1924Montecarlo': 'Montecarlo',
-        '1934': 'Monaco',
-        '1937': 'Monaco',
-        'Belga': 'Congo_Belga',
-        'Principato': 'Monaco'
-    }
-
-    # Funzione helper per lookup case-insensitive
-    def lookup_key(key):
-        if not key:
-            return None
-        k = str(key).strip()
-        # try direct lowercased
-        if k.lower() in COORDINATE_DB_LOWER:
-            return COORDINATE_DB_LOWER[k.lower()]
-        # try title-cased / underscores replaced
-        k2 = k.replace('_', ' ').title().replace(' ', '_')
-        if k2.lower() in COORDINATE_DB_LOWER:
-            return COORDINATE_DB_LOWER[k2.lower()]
-        # try removing trailing digits
-        k3 = re.sub(r'\d+$', '', k)
-        if k3.lower() in COORDINATE_DB_LOWER:
-            return COORDINATE_DB_LOWER[k3.lower()]
-        return None
-
-    # Controlla casi speciali nella città
-    if citta:
-        for key, value in special_cases.items():
-            if key.lower() in str(citta).lower():
-                res = lookup_key(value)
-                if res:
-                    return res
-
-        res = lookup_key(citta)
-        if res:
-            return res
-
-    # Controlla casi speciali nel paese
-    if paese in special_cases:
-        lookup = special_cases[paese]
-        res = lookup_key(lookup)
-        if res:
-            return res
-
-    # Poi col paese normale (case-insensitive)
-    res = lookup_key(paese)
-    if res:
-        return res
-
+    for location in (citta, paese):
+        if location:
+            coords = COORDINATE_DB_LOWER.get(coordinate_key(location.strip()))
+            if coords is not None:
+                return coords
     return None
 
 def main():
@@ -312,12 +261,11 @@ def main():
             continue
 
         # Crea nome leggibile
+        paese_display = COUNTRY_DISPLAY_NAMES.get(paese, paese.replace('_', ' '))
         if citta:
             nome_display = citta.replace('_', ' ')
-            paese_display = paese.replace('_', ' ')
         else:
-            nome_display = paese.replace('_', ' ')
-            paese_display = paese.replace('_', ' ')
+            nome_display = paese_display
 
         # costruisci l'URL relativo alla cartella static
         image_url = f'/static/jpeg/destinazioni/{rel_path.replace(os.sep, "/")}'
