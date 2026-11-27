@@ -121,7 +121,7 @@
         "Anno": 1937,
         "Località": "Cattolica",
         "Denominazione ufficio": "Forli",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Forli",
         "Datario": "D3",
         "linkDatario": "Cattolica_Forli_D3.jpeg"
     },
@@ -135,7 +135,7 @@
         "Anno": 1939,
         "Località": "Foggia",
         "Denominazione ufficio": "Corr. e Pacchi",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "CorrPacc",
         "Datario": "D1",
         "linkDatario": "Foggia_CorrPacc_D1.jpeg"
     },
@@ -191,7 +191,7 @@
         "Anno": 1942,
         "Località": "Genova",
         "Denominazione ufficio": "Corrispondenze",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Corr",
         "Datario": "D8",
         "linkDatario": "Genova_Corr_D8.jpeg"
     },
@@ -205,7 +205,7 @@
         "Anno": 1943,
         "Località": "Genova",
         "Denominazione ufficio": "Corrispondenze",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Corr",
         "Datario": "D8",
         "linkDatario": "Genova_Corr_D8.jpeg"
     },
@@ -219,7 +219,7 @@
         "Anno": 1937,
         "Località": "Gorizia",
         "Denominazione ufficio": "C.P.",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "CP",
         "Datario": "D1",
         "linkDatario": "Gorizia_CP_D1.jpeg"
     },
@@ -233,7 +233,7 @@
         "Anno": 1938,
         "Località": "Gorizia",
         "Denominazione ufficio": "C.P.",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "CP",
         "Datario": "D1",
         "linkDatario": "Gorizia_CP_D1.jpeg"
     },
@@ -247,7 +247,7 @@
         "Anno": 1939,
         "Località": "Massa Apuania",
         "Denominazione ufficio": "Arr. E Part",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "ArrPart",
         "Datario": "D1",
         "linkDatario": "Apuania_Massa_ArrPart_D1.jpeg"
     },
@@ -303,7 +303,7 @@
         "Anno": 1938,
         "Località": "Montecatini Terme",
         "Denominazione ufficio": "Pistoia",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Pistoia",
         "Datario": "D1",
         "linkDatario": "MontecatiniTerme_Pistoia_D1.jpeg"
     },
@@ -317,7 +317,7 @@
         "Anno": 1939,
         "Località": "Montecatini Terme",
         "Denominazione ufficio": "Pistoia",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Pistoia",
         "Datario": "D1",
         "linkDatario": "MontecatiniTerme_Pistoia_D1.jpeg"
     },
@@ -331,7 +331,7 @@
         "Anno": 1940,
         "Località": "Montecatini Terme",
         "Denominazione ufficio": "Pistoia",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Pistoia",
         "Datario": "D1",
         "linkDatario": "MontecatiniTerme_Pistoia_D1.jpeg"
     },
@@ -345,7 +345,7 @@
         "Anno": 1941,
         "Località": "Montecatini Terme",
         "Denominazione ufficio": "Pistoia",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Pistoia",
         "Datario": "D1",
         "linkDatario": "MontecatiniTerme_Pistoia_D1.jpeg"
     },
@@ -359,7 +359,7 @@
         "Anno": 1940,
         "Località": "Nuoro",
         "Denominazione ufficio": "Corr. e Pacchi",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "CorrPacc",
         "Datario": "D1",
         "linkDatario": "Nuoro_CorrPacc_D1.jpeg"
     },
@@ -443,7 +443,7 @@
         "Anno": 1937,
         "Località": "Prato",
         "Denominazione ufficio": "Firenze",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Firenze",
         "Datario": "D1",
         "linkDatario": "Prato_Firenze_D1.jpeg"
     },
@@ -457,7 +457,7 @@
         "Anno": 1938,
         "Località": "Prato",
         "Denominazione ufficio": "Firenze",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Firenze",
         "Datario": "D1",
         "linkDatario": "Prato_Firenze_D1.jpeg"
     },
@@ -471,7 +471,7 @@
         "Anno": 1939,
         "Località": "Predappio",
         "Denominazione ufficio": "Forli",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Forli",
         "Datario": "D1",
         "linkDatario": "Predappio_Forli_D1.jpeg"
     },
@@ -639,7 +639,7 @@
         "Anno": 1938,
         "Località": "Sesto S.Giovanni",
         "Denominazione ufficio": "Milano",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Milano",
         "Datario": "D1",
         "linkDatario": "SestoSGiovanni_Milano_D1.jpeg"
     },
@@ -653,7 +653,7 @@
         "Anno": 1940,
         "Località": "Sesto S.Giovanni",
         "Denominazione ufficio": "Milano",
-        "Denominazione ufficio breve": "",
+        "Denominazione ufficio breve": "Milano",
         "Datario": "D1",
         "linkDatario": "SestoSGiovanni_Milano_D1.jpeg"
     },
