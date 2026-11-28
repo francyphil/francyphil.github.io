@@ -325,12 +325,12 @@
     const ufficio = String(record["Denominazione ufficio"] || "").trim();
     const contextKey = `${localita}\u0000${ufficio}\u0000${code}`;
     const localitaKey = `${localita}\u0000\u0000${code}`;
-    const links = [
-      record.linkDatario,
-      ...(datarioLinksByContext.get(contextKey) || []),
-      ...(datarioLinksByContext.get(localitaKey) || []),
-    ];
-    return [...new Set(links.map((link) => getDatarioImgPathFromLink(link, record)).filter(Boolean))];
+    const directLinks = [record.linkDatario, ...(datarioLinksByContext.get(contextKey) || [])];
+    const directResolved = [...new Set(directLinks.map((link) => getDatarioImgPathFromLink(link, record)).filter(Boolean))];
+    if (directResolved.length > 0) return directResolved;
+
+    const localitaLinks = datarioLinksByContext.get(localitaKey) || [];
+    return [...new Set(localitaLinks.map((link) => getDatarioImgPathFromLink(link, record)).filter(Boolean))];
   }
 
   function attachDatarioPreview(td, record, value) {
