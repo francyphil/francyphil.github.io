@@ -810,5 +810,19 @@
         "Denominazione ufficio breve": "",
         "Datario": "",
         "linkDatario": ""
+    },
+    {
+        "Targhetta Tipo": "",
+        "Targhetta Ufficio": "",
+        "extra": "",
+        "Descrizione": "Onde Krag con Datario Doppio Cerchio",
+        "linkTarghetta": "",
+        "linkImgTarghetta": "",
+        "Anno": 1942,
+        "Località": "Viterbo",
+        "Denominazione ufficio": "C.P.",
+        "Denominazione ufficio breve": "",
+        "Datario": "",
+        "linkDatario": ""
     }
 ]
