@@ -1061,7 +1061,7 @@
         "Targhetta Ufficio": 64,
         "extra": "",
         "Periodo": "Regno",
-        "Macchina": "",
+        "Macchina": "Krag",
         "Descrizione": "Sottoscrivete al prestito e' un dovere ed un buon affare",
         "linkTarghetta": "",
         "Anno": 1920,
@@ -1676,8 +1676,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 101,
@@ -1900,8 +1900,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 114,
@@ -2012,8 +2012,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D2",
+        "linkDatario": "Torino_Centro_D2.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -2204,8 +2204,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 132,
@@ -2300,8 +2300,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D2",
+        "linkDatario": "Torino_Centro_D2.jpeg"
     },
     {
         "Ornaghi 1992": 138,
@@ -2716,8 +2716,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": "160A",
@@ -2732,8 +2732,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D3",
+        "linkDatario": "Torino_Centro_D3.jpeg"
     },
     {
         "Ornaghi 1992": 161,
@@ -2924,8 +2924,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D4",
+        "linkDatario": "Torino_Centro_D4.jpeg"
     },
     {
         "Ornaghi 1992": 172,
@@ -3084,8 +3084,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D4",
+        "linkDatario": "Torino_Centro_D4.jpeg"
     },
     {
         "Ornaghi 1992": 182,
@@ -3116,8 +3116,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 184,
@@ -3308,8 +3308,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D4",
+        "linkDatario": "Torino_Centro_D4.jpeg"
     },
     {
         "Ornaghi 1992": 193,
@@ -3500,8 +3500,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D4",
+        "linkDatario": "Torino_Centro_D4.jpeg"
     },
     {
         "Ornaghi 1992": 204,
@@ -4220,8 +4220,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 247,
@@ -4236,8 +4236,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D4",
+        "linkDatario": "Torino_Centro_D4.jpeg"
     },
     {
         "Ornaghi 1992": 248,
@@ -4876,8 +4876,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 284,
@@ -5290,10 +5290,10 @@
         "linkTarghetta": "",
         "Anno": 1924,
         "Località": "Torino",
-        "Denominazione ufficio": "Centro",
-        "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Denominazione ufficio": "Ferrovia",
+        "Denominazione ufficio breve": "Ferr",
+        "Datario": "D5",
+        "linkDatario": "Torino_Ferr_D5.jpeg"
     },
     {
         "Ornaghi 1992": "305R",
@@ -5308,8 +5308,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D2",
+        "linkDatario": "Torino_Centro_D2.jpeg"
     },
     {
         "Ornaghi 1992": "306R",
@@ -5388,8 +5388,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D4",
+        "linkDatario": "Torino_Centro_D4.jpeg"
     },
     {
         "Ornaghi 1992": 311,
@@ -6092,8 +6092,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 351,
@@ -7484,8 +7484,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D4",
+        "linkDatario": "Torino_Centro_D4.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -7500,8 +7500,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D2",
+        "linkDatario": "Torino_Centro_D2.jpeg"
     },
     {
         "Ornaghi 1992": 419,
@@ -7932,8 +7932,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D5",
+        "linkDatario": "Torino_Centro_D5.jpeg"
     },
     {
         "Ornaghi 1992": 438,
@@ -8220,8 +8220,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D5",
+        "linkDatario": "Torino_Centro_D5.jpeg"
     },
     {
         "Ornaghi 1992": 454,
@@ -8396,8 +8396,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D6",
+        "linkDatario": "Torino_Centro_D6.jpeg"
     },
     {
         "Ornaghi 1992": "463R",
@@ -8476,8 +8476,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D6",
+        "linkDatario": "Torino_Centro_D6.jpeg"
     },
     {
         "Ornaghi 1992": 466,
@@ -8748,8 +8748,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D2",
+        "linkDatario": "Torino_Centro_D2.jpeg"
     },
     {
         "Ornaghi 1992": 481,
@@ -9244,8 +9244,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 509,
@@ -9804,8 +9804,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": 536,
@@ -9948,8 +9948,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D1",
+        "linkDatario": "Torino_Centro_D1.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -9964,8 +9964,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": 542,
@@ -10108,8 +10108,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": 550,
@@ -11292,8 +11292,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": 615,
@@ -12028,8 +12028,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": "654R",
@@ -12044,8 +12044,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 655,
@@ -12060,8 +12060,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 656,
@@ -12076,8 +12076,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": "657R",
@@ -12236,8 +12236,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 667,
@@ -12988,8 +12988,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 711,
@@ -13548,8 +13548,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": 739,
@@ -13564,8 +13564,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 740,
@@ -13756,8 +13756,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 750,
@@ -13868,8 +13868,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 756,
@@ -14620,8 +14620,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": "800R",
@@ -14652,8 +14652,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": "801A",
@@ -14668,8 +14668,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 802,
@@ -15516,8 +15516,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -15532,8 +15532,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 849,
@@ -16044,8 +16044,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 878,
@@ -16060,8 +16060,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": 879,
@@ -16076,8 +16076,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D9",
+        "linkDatario": "Torino_Centro_D9.jpeg"
     },
     {
         "Ornaghi 1992": 880,
@@ -16156,8 +16156,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 885,
@@ -16172,8 +16172,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D9",
+        "linkDatario": "Torino_Centro_D9.jpeg"
     },
     {
         "Ornaghi 1992": 886,
@@ -16972,8 +16972,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": 934,
@@ -17100,8 +17100,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D7",
+        "linkDatario": "Torino_Centro_D7.jpeg"
     },
     {
         "Ornaghi 1992": 942,
@@ -17420,8 +17420,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D10",
+        "linkDatario": "Torino_Centro_D10.jpeg"
     },
     {
         "Ornaghi 1992": 960,
@@ -17772,8 +17772,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": "978R",
@@ -17788,8 +17788,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 979,
@@ -17964,8 +17964,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D9",
+        "linkDatario": "Torino_Centro_D9.jpeg"
     },
     {
         "Ornaghi 1992": 989,
@@ -18076,8 +18076,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 995,
@@ -18540,8 +18540,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1023,
@@ -18556,8 +18556,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D9",
+        "linkDatario": "Torino_Centro_D9.jpeg"
     },
     {
         "Ornaghi 1992": 1024,
@@ -19324,8 +19324,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1069,
@@ -19868,8 +19868,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1102,
@@ -20236,8 +20236,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1125,
@@ -21436,8 +21436,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1194,
@@ -22236,8 +22236,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1240,
@@ -23372,8 +23372,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1297,
@@ -23676,8 +23676,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D9",
+        "linkDatario": "Torino_Centro_D9.jpeg"
     },
     {
         "Ornaghi 1992": 1315,
@@ -24092,8 +24092,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 1339,
@@ -25484,8 +25484,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D9",
+        "linkDatario": "Torino_Centro_D9.jpeg"
     },
     {
         "Ornaghi 1992": "1414A",
@@ -27132,8 +27132,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D9",
+        "linkDatario": "Torino_Centro_D9.jpeg"
     },
     {
         "Ornaghi 1992": "1511A",
@@ -27148,8 +27148,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": "1511B",
@@ -27628,8 +27628,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1534,
@@ -27644,8 +27644,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1535,
@@ -27740,8 +27740,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1540,
@@ -27932,8 +27932,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": "1551A",
@@ -27948,8 +27948,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1552,
@@ -28060,8 +28060,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1557,
@@ -31116,8 +31116,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1714,
@@ -31132,8 +31132,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1715,
@@ -31148,8 +31148,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1715,
@@ -31164,8 +31164,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1716,
@@ -31228,8 +31228,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": "1718A",
@@ -31244,8 +31244,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D9",
+        "linkDatario": "Torino_Centro_D9.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -31260,8 +31260,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 1720,
@@ -31532,8 +31532,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": "1735A",
@@ -31548,8 +31548,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1736,
@@ -32044,8 +32044,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1764,
@@ -34620,8 +34620,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -34636,8 +34636,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 1908,
@@ -35116,8 +35116,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": "1932A",
@@ -35548,8 +35548,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1956,
@@ -35564,8 +35564,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 1957,
@@ -35756,8 +35756,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": "1966A",
@@ -35772,8 +35772,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -35788,8 +35788,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 1967,
@@ -37148,8 +37148,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -37164,8 +37164,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 2036,
@@ -37372,8 +37372,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -37388,8 +37388,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 2048,
@@ -37516,8 +37516,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": "2055A",
@@ -39340,8 +39340,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 2144,
@@ -39420,8 +39420,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 2149,
@@ -40012,8 +40012,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 2183,
@@ -40028,8 +40028,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -40044,8 +40044,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D13",
+        "linkDatario": "Torino_Centro_D13.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -40060,8 +40060,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -40076,8 +40076,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2184,
@@ -40556,8 +40556,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": "2209A",
@@ -40572,8 +40572,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D8",
+        "linkDatario": "Torino_Centro_D8.jpeg"
     },
     {
         "Ornaghi 1992": 2211,
@@ -40828,8 +40828,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D12",
+        "linkDatario": "Torino_Centro_D12.jpeg"
     },
     {
         "Ornaghi 1992": 2224,
@@ -42060,8 +42060,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2287,
@@ -42076,8 +42076,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 2288,
@@ -42812,8 +42812,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2326,
@@ -42828,8 +42828,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D13",
+        "linkDatario": "Torino_Centro_D13.jpeg"
     },
     {
         "Ornaghi 1992": 2327,
@@ -43804,8 +43804,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": "2379A",
@@ -43820,8 +43820,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D13",
+        "linkDatario": "Torino_Centro_D13.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -43836,8 +43836,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2380,
@@ -44012,8 +44012,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2390,
@@ -44636,8 +44636,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D13",
+        "linkDatario": "Torino_Centro_D13.jpeg"
     },
     {
         "Ornaghi 1992": 2426,
@@ -44652,8 +44652,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D15",
+        "linkDatario": "Torino_Centro_D15.jpeg"
     },
     {
         "Ornaghi 1992": 2427,
@@ -45004,8 +45004,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2445,
@@ -47244,8 +47244,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2571,
@@ -47612,8 +47612,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D15",
+        "linkDatario": "Torino_Centro_D15.jpeg"
     },
     {
         "Ornaghi 1992": 2592,
@@ -48556,8 +48556,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2647,
@@ -48940,8 +48940,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2669,
@@ -49228,8 +49228,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2686,
@@ -49244,8 +49244,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 2687,
@@ -49852,8 +49852,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2723,
@@ -50764,8 +50764,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D16",
+        "linkDatario": "Torino_Centro_D16.jpeg"
     },
     {
         "Ornaghi 1992": 2769,
@@ -51900,8 +51900,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D15",
+        "linkDatario": "Torino_Centro_D15.jpeg"
     },
     {
         "Ornaghi 1992": 2824,
@@ -51916,8 +51916,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D16",
+        "linkDatario": "Torino_Centro_D16.jpeg"
     },
     {
         "Ornaghi 1992": 2825,
@@ -52460,8 +52460,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D16",
+        "linkDatario": "Torino_Centro_D16.jpeg"
     },
     {
         "Ornaghi 1992": 2858,
@@ -52476,8 +52476,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2859,
@@ -53180,8 +53180,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2897,
@@ -53196,8 +53196,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -53212,8 +53212,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D17",
+        "linkDatario": "Torino_Centro_D17.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -53532,8 +53532,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D17",
+        "linkDatario": "Torino_Centro_D17.jpeg"
     },
     {
         "Ornaghi 1992": "2913A",
@@ -53548,8 +53548,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D14",
+        "linkDatario": "Torino_Centro_D14.jpeg"
     },
     {
         "Ornaghi 1992": 2914,
@@ -54220,8 +54220,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D17",
+        "linkDatario": "Torino_Centro_D17.jpeg"
     },
     {
         "Ornaghi 1992": 2949,
@@ -55356,8 +55356,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D17",
+        "linkDatario": "Torino_Centro_D17.jpeg"
     },
     {
         "Ornaghi 1992": 3013,
@@ -57180,8 +57180,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D17",
+        "linkDatario": "Torino_Centro_D17.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -57628,8 +57628,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D17",
+        "linkDatario": "Torino_Centro_D17.jpeg"
     },
     {
         "Ornaghi 1992": 3130,
@@ -59532,8 +59532,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 3230,
@@ -60668,8 +60668,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 3290,
@@ -61196,8 +61196,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 3322,
@@ -61724,8 +61724,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 3353,
@@ -63004,8 +63004,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": "",
@@ -63516,8 +63516,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 3441,
@@ -64668,8 +64668,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D11",
+        "linkDatario": "Torino_Centro_D11.jpeg"
     },
     {
         "Ornaghi 1992": 3504,
@@ -69084,8 +69084,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D17",
+        "linkDatario": "Torino_Centro_D17.jpeg"
     },
     {
         "Ornaghi 1992": 3728,
@@ -69132,8 +69132,8 @@
         "Località": "Torino",
         "Denominazione ufficio": "Centro",
         "Denominazione ufficio breve": "Centro",
-        "Datario": "",
-        "linkDatario": ""
+        "Datario": "D18",
+        "linkDatario": "Torino_Centro_D18.jpeg"
     },
     {
         "Ornaghi 1992": 3731,
