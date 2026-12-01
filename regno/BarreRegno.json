@@ -120,7 +120,21 @@
         "linkImgTarghetta": "",
         "Anno": 1937,
         "Località": "Cattolica",
-        "Denominazione ufficio": "Forli",
+        "Denominazione ufficio": "Forlì",
+        "Denominazione ufficio breve": "Forli",
+        "Datario": "D3",
+        "linkDatario": "Cattolica_Forli_D3.jpeg"
+    },
+    {
+        "Targhetta Tipo": "",
+        "Targhetta Ufficio": "",
+        "extra": "",
+        "Descrizione": "Barre",
+        "linkTarghetta": "",
+        "linkImgTarghetta": "",
+        "Anno": 1938,
+        "Località": "Cattolica",
+        "Denominazione ufficio": "Forlì",
         "Denominazione ufficio breve": "Forli",
         "Datario": "D3",
         "linkDatario": "Cattolica_Forli_D3.jpeg"
@@ -250,6 +264,20 @@
         "Denominazione ufficio breve": "ArrPart",
         "Datario": "D1",
         "linkDatario": "Apuania_Massa_ArrPart_D1.jpeg"
+    },
+    {
+        "Targhetta Tipo": "",
+        "Targhetta Ufficio": "",
+        "extra": "",
+        "Descrizione": "Barre",
+        "linkTarghetta": "",
+        "linkImgTarghetta": "",
+        "Anno": 1942,
+        "Località": "Milano",
+        "Denominazione ufficio": "Arrivi Distribuzione",
+        "Denominazione ufficio breve": "ArrDistr4",
+        "Datario": "D27",
+        "linkDatario": "Milano_ArrDistr4_D27.jpeg"
     },
     {
         "Targhetta Tipo": "",
