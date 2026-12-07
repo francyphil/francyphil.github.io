@@ -1,15 +1,15 @@
 {
   "total_pages": 73,
-  "total_images": 4340,
+  "total_images": 4341,
   "sections": {
     "Regno": {
-      "total_catalogati": 4329,
-      "images_present": 3978,
+      "total_catalogati": 4330,
+      "images_present": 3979,
       "images_pct": 91.9,
       "datario_present": 3852,
       "datario_pct": 89.0,
       "targhette_in_ornaghi_1992": 3985,
-      "targhette_nuove_vs_ornaghi_1992": 344
+      "targhette_nuove_vs_ornaghi_1992": 345
     },
     "Trieste A": {
       "total_catalogati": 22,
@@ -26,7 +26,7 @@
       "datario_pct": 75.0
     }
   },
-  "total_targhette": 4375,
+  "total_targhette": 4376,
   "total_localita": 51,
   "total_datari": 878,
   "total_onde": 1739,
