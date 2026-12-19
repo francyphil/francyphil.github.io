@@ -287,6 +287,19 @@
     },
     {
         "Targhetta Tipo": 2,
+        "Targhetta Ufficio": 22,
+        "extra": "A",
+        "Descrizione": "Italiani visitate la tripolitania",
+        "linkTarghetta": "",
+        "Anno": 1938,
+        "Località": "Tripoli",
+        "Denominazione ufficio": "Corrispondenze",
+        "Denominazione ufficio breve": "Corr",
+        "Datario": "D3",
+        "linkDatario": "Tripoli_Corr_D3.jpeg"
+    },
+    {
+        "Targhetta Tipo": 2,
         "Targhetta Ufficio": 23,
         "extra": "",
         "Descrizione": "Italiani visitate la tripolitania",

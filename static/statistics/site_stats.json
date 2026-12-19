@@ -1,6 +1,6 @@
 {
   "total_pages": 73,
-  "total_images": 4390,
+  "total_images": 4398,
   "sections": {
     "Regno": {
       "total_catalogati": 4331,
@@ -19,14 +19,14 @@
       "datario_pct": 90.9
     },
     "Libia": {
-      "total_catalogati": 24,
+      "total_catalogati": 25,
       "images_present": 18,
-      "images_pct": 75.0,
-      "datario_present": 18,
-      "datario_pct": 75.0
+      "images_pct": 72.0,
+      "datario_present": 19,
+      "datario_pct": 76.0
     }
   },
-  "total_targhette": 4377,
+  "total_targhette": 4378,
   "total_localita": 51,
   "total_datari": 881,
   "total_onde": 1745,
