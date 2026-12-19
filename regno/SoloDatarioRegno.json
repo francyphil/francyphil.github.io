@@ -178,6 +178,20 @@
         "Località": "Milano",
         "Denominazione ufficio": "Centro Arrivi",
         "Denominazione ufficio breve": "CentroArr",
+        "Datario": "D5",
+        "linkDatario": ""
+    },
+    {
+        "Targhetta Tipo": "",
+        "Targhetta Ufficio": "",
+        "extra": "",
+        "Descrizione": "Solo Datario",
+        "linkTarghetta": "",
+        "linkImgTarghetta": "",
+        "Anno": 1924,
+        "Località": "Milano",
+        "Denominazione ufficio": "Centro Arrivi",
+        "Denominazione ufficio breve": "CentroArr",
         "Datario": "D6",
         "linkDatario": ""
     },
