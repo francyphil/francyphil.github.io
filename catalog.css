@@ -1,16 +1,20 @@
 /* ===== Catalog common styles ===== */
 
 body {
-  font-family: sans-serif;
+  font-family: var(--font-body, sans-serif);
   margin: 0;
   padding: 0;
-  margin-top: 55px;
+  margin-top: var(--nav-height, 56px);
 }
 
 /* Wrapper tabella scrollabile */
 .table-wrapper {
   overflow-x: auto;
   margin-top: 20px;
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--shadow-sm);
 }
 
 .catalog-export-actions {
@@ -41,10 +45,10 @@ body {
 }
 
 .catalog-export-button {
-  border: 1px solid #27834a;
-  border-radius: 4px;
-  padding: 5px 10px;
-  background: #2f9a58;
+  border: 1px solid var(--color-accent-strong, #15803d);
+  border-radius: 6px;
+  padding: 5px 14px;
+  background: var(--color-accent, #16a34a);
   font-weight: 500;
   color: #fff;
   font: inherit;
@@ -61,7 +65,7 @@ body {
   justify-content: center;
 }
 .catalog-export-button:hover:not(:disabled) {
-  background: #247a45;
+  background: var(--color-accent-strong, #15803d);
 }
 
 .catalog-export-button:disabled {
@@ -88,15 +92,23 @@ table {
 }
 th,
 td {
-  border: 1px solid #ccc;
-  padding: 5px 10px;
+  border: none;
+  border-left: 1px solid var(--color-border, #e2e8f0);
+  border-right: 1px solid var(--color-border, #e2e8f0);
+  border-bottom: 1px solid var(--color-border, #e2e8f0);
+  padding: 8px 12px;
   text-align: left;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 th {
-  background-color: #f0f0f0;
+  background-color: #f8fafc;
+  color: var(--color-ink, #1e293b);
+  font-weight: 600;
+}
+tbody tr:hover td {
+  background-color: #f1f8f4;
 }
 
 /* Riga filtri: overflow visibile per i dropdown */
@@ -116,20 +128,22 @@ th {
 
 /* Card */
 .card {
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  padding: 10px;
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--shadow-sm);
+  padding: 12px;
   width: calc(25% - 15px);
   box-sizing: border-box;
-  background-color: #f9f9f9;
+  background-color: var(--color-surface, #fff);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
   height: auto;
 }
 .card:hover {
-  transform: scale(1.02);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
 }
 
 /* Container fisso per l'immagine */
@@ -139,9 +153,9 @@ th {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #f9f9f9;
-  border-radius: 5px;
-  margin-bottom: 5px;
+  background-color: #f8fafc;
+  border-radius: var(--radius-sm, 8px);
+  margin-bottom: 8px;
   overflow: hidden;
 }
 
@@ -310,8 +324,8 @@ select {
   -moz-appearance: none;
   appearance: none;
   background-color: #fff;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-sm, 8px);
   padding: 6px 30px 6px 10px;
   font-size: 14px;
   font-family: inherit;
@@ -328,8 +342,8 @@ select:hover {
 
 select:focus {
   outline: none;
-  border-color: #666;
-  box-shadow: 0 0 0 2px rgba(102, 102, 102, 0.1);
+  border-color: var(--color-accent, #16a34a);
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
 }
 
 select[multiple] {
@@ -354,8 +368,8 @@ select[multiple] {
   width: 100%;
   padding: 5px 8px;
   background: #fff;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-sm, 8px);
   font-size: 13px;
   font-family: inherit;
   cursor: pointer;
@@ -455,9 +469,10 @@ select[multiple] {
 .controlli-box {
   width: auto;
   margin: 0 0 10px 0;
-  background: transparent;
-  border: 1px solid #ccc;
-  border-radius: 8px;
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: var(--shadow-sm);
   box-sizing: border-box;
   padding: 12px 18px 15px 18px;
   display: flex;
@@ -470,7 +485,7 @@ select[multiple] {
   font-weight: 600;
   font-size: 14px;
   color: #666;
-  background: #fff;
+  background: var(--color-surface, #fff);
 }
 
 .loading-indicator {
@@ -511,11 +526,11 @@ select[multiple] {
 /* Pulsante azzera filtri desktop */
 .reset-filters-desktop {
   margin-left: 0;
-  padding: 5px 16px;
+  padding: 5px 14px;
   background-color: #e74c3c;
   color: #fff;
-  border: none;
-  border-radius: 4px;
+  border: 1px solid #c0392b;
+  border-radius: 6px;
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
@@ -568,9 +583,9 @@ select[multiple] {
   font-size: 10px;
 }
 .page-dot.active {
-  background: #4caf50;
+  background: var(--color-accent, #16a34a);
   color: #fff;
-  border-color: #4caf50;
+  border-color: var(--color-accent, #16a34a);
 }
 .page-arrow {
   display: inline-flex;

@@ -1,6 +1,8 @@
 .breadcrumb-container {
-  background: #fff !important;
-  padding: 5px 5px 5px 5px;
+  background: rgba(255, 255, 255, 0.85) !important;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  padding: 6px 16px;
   margin: 0 0 16px 0;
   font-size: 0.85em;
   display: block;
@@ -9,7 +11,7 @@
   z-index: 2;
   box-sizing: border-box;
   line-height: 1;
-  border-bottom: 1px solid #e0e0e0;
+  border-bottom: 1px solid var(--color-border, #e2e8f0);
 }
 
 .breadcrumb {
@@ -17,43 +19,49 @@
   display: flex;
   align-items: center;
   gap: 2px;
-  color: #333 !important;
+  color: var(--color-muted, #64748b) !important;
   position: relative;
   z-index: 1;
   padding: 2px 0;
   height: auto;
   line-height: 1.2;
   background: none !important;
+  border: none !important;
   box-shadow: none !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
 
 .breadcrumb span,
 .breadcrumb a {
-  color: #333 !important;
+  color: var(--color-muted, #64748b) !important;
   text-decoration: none;
-  transition: opacity 0.2s ease;
+  transition: color 0.2s ease;
   margin: 0;
-  padding: 5px 5px;  /* Regola il padding della breadcrumb qui!*/
+  padding: 5px 5px; /* Regola il padding della breadcrumb qui!*/
   display: inline;
+  height: auto;
+  font-size: inherit;
+  font-weight: 400;
 }
 
 .breadcrumb a:hover {
-  color: red !important;
+  color: var(--color-accent-strong, #15803d) !important;
   text-decoration: underline;
   background: none !important;
 }
 
 .breadcrumb-separator {
-  color: #350d92 !important;
+  color: #cbd5e1 !important;
   user-select: none;
 }
 
 .breadcrumb-current {
-  color: #333 !important;
-  font-weight: 500;
+  color: var(--color-ink, #1e293b) !important;
+  font-weight: 600 !important;
 }
 
 /* Aggiungi padding al body per compensare breadcrumb fisso */
 body {
-  padding-top: 10px
+  padding-top: 10px;
 }

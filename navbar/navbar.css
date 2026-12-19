@@ -1,75 +1,10 @@
-
-/* Sottomenù multilivello: solo uno visibile per volta */
-.dropdown-submenu {
-  position: relative;
-}
-.dropdown-content-sub {
-  display: none;
-  position: absolute;
-  left: 100%;
-  top: 0;
-  min-width: 180px;
-  background: #333;
-  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-  z-index: 1003;
-  flex-direction: column;
-}
-.dropdown-submenu:hover > .dropdown-content-sub {
-  display: flex;
-}
-/* Dropdown menu */
-.dropdown {
-  position: relative;
-}
-
-.dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: #333;
-  min-width: 180px;
-  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-  z-index: 1002;
-  flex-direction: column;
-  padding: 0;
-  margin: 0;
-}
-
-/* Mostra solo il dropdown principale al passaggio su Catalogo */
-.dropdown:hover > .dropdown-content {
-  display: flex;
-}
-
-/* Mostra solo il relativo sotto-sottomenu al passaggio su Regno o Colonie */
-.dropdown-content .dropdown-submenu > .dropdown-content {
-  display: none;
-}
-.dropdown-content .dropdown-submenu:hover > .dropdown-content {
-  display: flex;
-  left: 100%;
-  top: 0;
-}
-
-.dropdown-content li {
-  width: 100%;
-}
-
-.dropdown-content a {
-  padding: 12px 20px;
-  color: white;
-  background: none;
-  border: none;
-  text-align: left;
-}
-
-.dropdown:hover .dropdown-content {
-  display: flex;
-}
 /* Barra di navigazione */
 nav {
-  background-color: #333;
+  background: #0f172a;
   padding: 0;
   margin: 0;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.18);
   position: fixed;
   top: 0;
   left: 0;
@@ -77,13 +12,16 @@ nav {
   width: 100%;
   box-sizing: border-box;
   z-index: 1001;
+  font-family: var(--font-body, system-ui, sans-serif);
 }
 
 nav ul {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 0 12px;
   display: flex;
+  align-items: stretch;
+  gap: 2px;
 }
 
 nav li {
@@ -91,19 +29,148 @@ nav li {
 }
 
 nav a {
-  display: block;
-  color: white;
+  display: flex;
+  align-items: center;
+  height: var(--nav-height, 56px);
+  box-sizing: border-box;
+  color: #e2e8f0;
   text-decoration: none;
-  padding: 10px 25px;
-  transition: background-color 0.3s;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  padding: 0 16px;
+  position: relative;
+  transition: color 0.2s, background-color 0.2s;
 }
 
-nav a:hover {
-  background-color: #555;
+nav a:hover,
+.dropdown:hover > a {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.07);
 }
 
+/* Voce attiva: sottolineatura accent */
 nav a.active {
-  background-color: #4CAF50;
+  color: #fff;
+  background: transparent;
+}
+nav > ul > li > a.active::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 0;
+  height: 3px;
+  background: #4ade80;
+  border-radius: 3px 3px 0 0;
+}
+
+/* Freccia sulle voci con dropdown (desktop) */
+@media (min-width: 769px) {
+  nav > ul > li.dropdown > a::before {
+    content: "";
+    order: 2;
+    width: 6px;
+    height: 6px;
+    margin-left: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    opacity: 0.7;
+  }
+}
+
+/* Dropdown menu */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content,
+.dropdown-content-sub {
+  display: none;
+  position: absolute;
+  background: #1e293b;
+  min-width: 200px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.35);
+  flex-direction: column;
+  padding: 6px;
+  margin: 0;
+  gap: 0;
+  animation: navMenuIn 0.15s ease-out;
+}
+
+@keyframes navMenuIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-content {
+  z-index: 1002;
+  top: 100%;
+  left: 0;
+}
+
+/* Sottomenù multilivello: solo uno visibile per volta */
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-content-sub {
+  left: 100%;
+  top: -7px;
+  z-index: 1003;
+  border-radius: 4px;
+}
+
+.dropdown:hover > .dropdown-content {
+  display: flex;
+}
+
+.dropdown-content .dropdown-submenu > .dropdown-content {
+  display: none;
+}
+.dropdown-submenu:hover > .dropdown-content-sub {
+  display: flex;
+}
+
+.dropdown-content li {
+  width: 100%;
+}
+
+.dropdown-content a,
+.dropdown-content-sub a {
+  height: auto;
+  padding: 10px 14px;
+  color: #f1f5f9;
+  border-radius: 3px;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.dropdown-content a:hover,
+.dropdown-content-sub a:hover {
+  background: rgba(74, 222, 128, 0.16);
+  color: #fff;
+}
+
+/* Freccia per i sottomenu laterali (desktop) */
+@media (min-width: 769px) {
+  .dropdown-submenu.has-sub > a {
+    justify-content: space-between;
+    gap: 18px;
+  }
+  .dropdown-submenu.has-sub > a::after {
+    content: "›";
+    font-size: 1.1rem;
+    opacity: 0.6;
+  }
 }
 
 /* Hamburger button - nascosto su desktop */
@@ -112,41 +179,51 @@ nav a.active {
   background: none;
   border: none;
   cursor: pointer;
-  padding: 10px 15px;
+  padding: 14px 16px;
   z-index: 1010;
 }
 
 .hamburger span {
   display: block;
-  width: 25px;
-  height: 3px;
-  background: white;
+  width: 24px;
+  height: 2px;
+  background: #fff;
   margin: 5px 0;
   border-radius: 2px;
   transition: all 0.3s ease;
 }
 
 .hamburger.active span:nth-child(1) {
-  transform: rotate(45deg) translate(5px, 6px);
+  transform: rotate(45deg) translate(5px, 5px);
 }
 .hamburger.active span:nth-child(2) {
   opacity: 0;
 }
 .hamburger.active span:nth-child(3) {
-  transform: rotate(-45deg) translate(5px, -6px);
+  transform: rotate(-45deg) translate(5px, -5px);
 }
 
 /* ===== MOBILE ===== */
 @media (max-width: 768px) {
+  :root {
+    --nav-height: 43px;
+  }
+
   .hamburger {
     display: block;
+    padding-top: 8px;
+    padding-bottom: 8px;
   }
 
   nav ul {
     display: none;
     flex-direction: column;
     width: 100%;
-    background-color: #333;
+    padding: 0;
+    gap: 0;
+    background: #0f172a;
+    max-height: calc(100vh - var(--nav-height, 56px));
+    overflow-y: auto;
   }
 
   nav ul.nav-open {
@@ -155,30 +232,43 @@ nav a.active {
 
   nav li {
     width: 100%;
-    border-top: 1px solid #444;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
   }
 
   nav a {
+    height: auto;
     padding: 14px 20px;
   }
 
-  /* Dropdown: apri/chiudi con click via JS */
-  .dropdown-content {
-    position: static;
-    box-shadow: none;
-    background-color: #3d3d3d;
-    width: 100%;
+  nav > ul > li > a.active::after {
+    display: none;
+  }
+  nav a.active {
+    background: rgba(74, 222, 128, 0.16);
+    color: #4ade80;
   }
 
+  /* Dropdown: apri/chiudi con click via JS */
+  .dropdown-content,
   .dropdown-content-sub {
     position: static;
     box-shadow: none;
-    background-color: #474747;
+    border: none;
+    border-radius: 0;
+    animation: none;
+    padding: 0;
     width: 100%;
+    background: #1e293b;
   }
 
-  .dropdown-content a {
-    padding-left: 35px;
+  .dropdown-content-sub {
+    background: #273449;
+  }
+
+  .dropdown-content a,
+  .dropdown-content-sub a {
+    border-radius: 0;
+    padding: 12px 20px 12px 35px;
   }
 
   .dropdown-content-sub a {
@@ -192,23 +282,26 @@ nav a.active {
   }
 
   /* Chevron visivo per i link che aprono sottomenu */
+  .dropdown > a {
+    justify-content: space-between;
+  }
   .dropdown > a::after {
-    content: ' ›';
-    float: right;
-    font-size: 18px;
+    content: "›";
+    font-size: 20px;
     line-height: 1;
     transition: transform 0.25s;
     display: inline-block;
   }
-  .dropdown.sub-open-li > a::after,
-  .dropdown > .dropdown-content.sub-open ~ a::after {
+  .dropdown.sub-open-li > a::after {
     transform: rotate(90deg);
   }
   /* Applica il chevron solo ai sotto-voci che hanno sub-submenu */
+  .dropdown-submenu.has-sub > a {
+    justify-content: space-between;
+  }
   .dropdown-submenu.has-sub > a::after {
-    content: ' ›';
-    float: right;
-    font-size: 16px;
+    content: "›";
+    font-size: 18px;
     line-height: 1;
     transition: transform 0.25s;
     display: inline-block;

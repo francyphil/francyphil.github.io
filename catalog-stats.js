@@ -3,11 +3,12 @@
     const css = `
   .catalog-stats-container { margin-top: 16px; display: flex; justify-content: center; }
   .catalog-stats { max-width: 800px; width: 100%; border-collapse: collapse; margin-top: 8px; margin-left: auto; margin-right: auto; }
-  .catalog-stats th, .catalog-stats td { border: 1px solid #e0e0e0; padding: 8px 10px; text-align: center; }
-  .catalog-stats th { background: #f7f7f7; font-weight: 700; }
+  .catalog-stats th, .catalog-stats td { border: none; border-bottom: 1px solid #e2e8f0; padding: 10px 12px; text-align: center; }
+  .catalog-stats th { background: #f8fafc; font-weight: 600; }
+  .catalog-stats { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(15,23,42,.08); border: 1px solid #e2e8f0; }
   .catalog-stats .pct { text-align: center; width: 180px; }
-  .catalog-stats .progress { background: #f1f1f1; border-radius: 14px; overflow: hidden; height: 20px; position: relative; }
-  .catalog-stats .progress-bar { background: linear-gradient(90deg, #4caf50, #2e7d32); height: 100%; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; white-space: nowrap; }
+  .catalog-stats .progress { background: #e2e8f0; border-radius: 14px; overflow: hidden; height: 20px; position: relative; }
+  .catalog-stats .progress-bar { background: linear-gradient(90deg, #4ade80, #16a34a); height: 100%; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; white-space: nowrap; }
   .catalog-stats .progress-text { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 12px; font-weight: 700; color: #000; pointer-events: none; z-index: 2; }
   `;
     const s = document.createElement('style');
