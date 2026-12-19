@@ -100,8 +100,8 @@
         var CATALOG_CONFIG = {
           jsonFile: "OndeTrieste.json",
           getImgPath: function(r) {
-            var link = (r["linkDatario"] || "").trim();
-            return link ? "imgDatariTriestea/" + link.replace(/\.(jpeg|jpg|png)$/i, "_square.$1") : "";
+            var link = (r["linkImgTarghetta"] || "").trim();
+            return link ? "imgOnde/" + link : "";
           },
           customCell: function(td, campo, val, r) {
             if (campo === "Denominazione ufficio") {

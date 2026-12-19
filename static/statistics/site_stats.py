@@ -10,6 +10,31 @@ import csv
 from pathlib import Path
 
 
+CATALOG_JSONS_BY_SECTION = {
+    "Regno": {
+        "targhette": [("regno", "targhetteRegno.json")],
+        "barre": [("regno", "BarreRegno.json")],
+        "onde": [("regno", "OndeRegno.json")],
+    },
+    "Trieste A": {
+        "targhette": [("triestea", "targhetteTriesteA.json")],
+        "barre": [
+            ("triestea", "BarreTriesteA.json"),
+            ("triestea", "BarreTrieste.json"),
+            ("triestea", "barreTriesteA.json"),
+        ],
+        "onde": [("triestea", "OndeTrieste.json")],
+    },
+    "Libia": {
+        "targhette": [("colonie/libia", "targhetteLibia.json")],
+        "barre": [("colonie/libia", "BarreLibia.json")],
+        "onde": [("colonie/libia", "ondeLibia.json")],
+    },
+}
+
+CATALOG_KINDS = ("targhette", "barre", "onde")
+
+
 def count_html_pages(root_dir):
     html_files = []
     for file_path in Path(root_dir).rglob("*.html"):
@@ -136,13 +161,69 @@ def compute_section_stats(root_dir: Path, folder: str, json_filename: str, image
 
         if found:
             images_present += 1
-        # Controlla se l'annullo ha un datario (linkDatario non vuoto)
-        link_datario = item.get("linkDatario", "")
-        if link_datario and str(link_datario).strip() != "":
+        if found or str(item.get("Datario") or "").strip():
             datario_present += 1
     pct = round((images_present / total) * 100, 1) if total > 0 else 0.0
     datario_pct = round((datario_present / total) * 100, 1) if total > 0 else 0.0
     return {"total_catalogati": total, "images_present": images_present, "images_pct": pct, "datario_present": datario_present, "datario_pct": datario_pct}
+
+
+def compute_linked_catalog_stats(
+    root_dir: Path,
+    section_name: str,
+    catalog_name: str,
+    catalog_files: list,
+) -> dict:
+    records = []
+    for folder, json_filename in catalog_files:
+        json_path = root_dir / folder / json_filename
+        if json_path.exists():
+            with open(json_path, "r", encoding="utf-8") as f:
+                records.extend(json.load(f))
+
+    images_present = 0
+    datario_present = 0
+    for item in records:
+        image_paths = []
+        if section_name == "Regno" and catalog_name == "barre":
+            link = (item.get("linkDatario") or "").strip()
+            if link:
+                image_paths.append(root_dir / "regno" / "imgDatariRegno" / link)
+        elif section_name == "Regno" and catalog_name == "onde":
+            link = (item.get("linkImgTarghetta") or "").strip()
+            if link:
+                image_paths.append(root_dir / "regno" / "imgOnde" / link)
+        elif section_name == "Trieste A" and catalog_name == "onde":
+            link = (item.get("linkImgTarghetta") or "").strip()
+            if link:
+                image_paths.append(root_dir / "triestea" / "imgOnde" / link)
+        elif section_name == "Libia":
+            ufficio = str(item.get("Targhetta Ufficio") or "").strip()
+            if ufficio:
+                extra = str(item.get("extra") or "").strip()
+                extra_part = f"_{extra}" if extra else ""
+                image_paths.append(
+                    root_dir
+                    / "colonie"
+                    / "libia"
+                    / "img"
+                    / f"prev_tripoli_{ufficio}{extra_part}.jpeg"
+                )
+
+        image_present = any(path.is_file() for path in image_paths)
+        if image_present:
+            images_present += 1
+        if image_present or str(item.get("Datario") or "").strip():
+            datario_present += 1
+
+    total = len(records)
+    return {
+        "total_catalogati": total,
+        "images_present": images_present,
+        "images_pct": round(images_present / total * 100, 1) if total else 0.0,
+        "datario_present": datario_present,
+        "datario_pct": round(datario_present / total * 100, 1) if total else 0.0,
+    }
 
 
 def write_missing_images_report(root_dir: Path, out_csv: Path, image_index: dict = None):
@@ -298,6 +379,30 @@ def main():
             "Libia": libia_stats,
         },
     }
+    for section_name, catalogs in CATALOG_JSONS_BY_SECTION.items():
+        section_stats = stats["sections"][section_name]
+        section_stats["catalogs"] = {}
+        for catalog_name in CATALOG_KINDS:
+            if catalog_name == "targhette":
+                category_stats = section_stats
+            else:
+                category_stats = compute_linked_catalog_stats(
+                    project_dir,
+                    section_name,
+                    catalog_name,
+                    catalogs[catalog_name],
+                )
+            section_stats["catalogs"][catalog_name.title()] = {
+                key: category_stats.get(key, 0)
+                for key in (
+                    "total_catalogati",
+                    "images_present",
+                    "images_pct",
+                    "datario_present",
+                    "datario_pct",
+                )
+            }
+
     # Retrocompatibilità: totale targhette = somma delle sezioni
     total_targhette = 0
     for s in stats["sections"].values():
@@ -358,43 +463,14 @@ def main():
                 pass
     stats["total_datari"] = len(datari_set)
 
-    # Conta onde classificate
-    total_onde = 0
-    for onde_folder, onde_file in [
-        ("regno", "OndeRegno.json"),
-        ("colonie/libia", "ondeLibia.json"),
-        ("triestea", "OndeTrieste.json"),
-    ]:
-        onde_json = project_dir / onde_folder / onde_file
-        if onde_json.exists():
-            try:
-                with open(onde_json, "r", encoding="utf-8") as f:
-                    total_onde += len(json.load(f))
-            except Exception:
-                pass
-    stats["total_onde"] = total_onde
-
-    # Conta barre classificate su tutte le sezioni disponibili.
-    # Trieste A al momento non ha un JSON barre standardizzato nel repo,
-    # ma lasciamo candidate path per compatibilita' futura.
-    BARRE_JSONS = [
-        ("regno", "BarreRegno.json"),
-        ("colonie/libia", "BarreLibia.json"),
-        ("triestea", "BarreTriesteA.json"),
-        ("triestea", "BarreTrieste.json"),
-        ("triestea", "barreTriesteA.json"),
-    ]
-    total_barre = 0
-    for folder, barre_file in BARRE_JSONS:
-        barre_json = project_dir / folder / barre_file
-        if not barre_json.exists():
-            continue
-        try:
-            with open(barre_json, "r", encoding="utf-8") as f:
-                total_barre += len(json.load(f))
-        except Exception:
-            pass
-    stats["total_barre"] = total_barre
+    stats["total_onde"] = sum(
+        section["catalogs"]["Onde"]["total_catalogati"]
+        for section in stats["sections"].values()
+    )
+    stats["total_barre"] = sum(
+        section["catalogs"]["Barre"]["total_catalogati"]
+        for section in stats["sections"].values()
+    )
 
     # Conta targhette del Regno presenti nel catalogo Ornaghi 1992
     # Non si filtra per Periodo perché il campo "Ornaghi 1992" indica già

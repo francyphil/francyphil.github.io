@@ -1,8 +1,8 @@
 (function () {
   function injectStyles() {
     const css = `
-  .catalog-stats-container { margin-top: 16px; display: flex; justify-content: center; }
-  .catalog-stats { max-width: 800px; width: 100%; border-collapse: collapse; margin-top: 8px; margin-left: auto; margin-right: auto; }
+  .catalog-stats-container { margin-top: 16px; display: flex; justify-content: center; overflow-x: auto; }
+  .catalog-stats { max-width: 1000px; min-width: 800px; width: 100%; border-collapse: collapse; margin-top: 8px; margin-left: auto; margin-right: auto; }
   .catalog-stats th, .catalog-stats td { border: none; border-bottom: 1px solid #e2e8f0; padding: 10px 12px; text-align: center; }
   .catalog-stats th { background: #f8fafc; font-weight: 600; }
   .catalog-stats { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(15,23,42,.08); border: 1px solid #e2e8f0; }
@@ -29,7 +29,7 @@
 
         const thead = document.createElement('thead');
         const headerRow = document.createElement('tr');
-        ['Sezione', 'Catalogati', 'Immagini', '% immagini', 'Datari', '% datari']
+        ['Gruppo', 'Tipo', 'Catalogati', 'Immagini', '% immagini', 'Datario', '% Datario']
           .forEach(label => {
             const th = document.createElement('th');
             th.textContent = label;
@@ -67,16 +67,30 @@
           row.appendChild(cell);
         };
 
-        Object.keys(sections).forEach(name => {
-          const s = sections[name] || {};
-          const row = document.createElement('tr');
-          appendTextCell(row, name);
-          appendTextCell(row, s.total_catalogati || 0);
-          appendTextCell(row, s.images_present || 0);
-          appendProgressCell(row, s.images_pct || 0);
-          appendTextCell(row, s.datario_present || 0);
-          appendProgressCell(row, s.datario_pct || 0);
-          tbody.appendChild(row);
+        const sectionOrder = ['Regno', 'Libia', 'Trieste A'];
+        sectionOrder.forEach(name => {
+          const section = sections[name] || {};
+          const catalogs = section.catalogs || {
+            Targhette: {
+              total_catalogati: section.total_catalogati,
+              images_present: section.images_present,
+              images_pct: section.images_pct,
+              datario_present: section.datario_present,
+              datario_pct: section.datario_pct
+            }
+          };
+          Object.entries(catalogs).forEach(([catalogName, stats]) => {
+            if (name === 'Trieste A' && catalogName === 'Barre') return;
+            const row = document.createElement('tr');
+            appendTextCell(row, name);
+            appendTextCell(row, catalogName);
+            appendTextCell(row, stats.total_catalogati || 0);
+            appendTextCell(row, stats.images_present || 0);
+            appendProgressCell(row, stats.images_pct || 0);
+            appendTextCell(row, stats.datario_present || 0);
+            appendProgressCell(row, stats.datario_pct || 0);
+            tbody.appendChild(row);
+          });
         });
         table.appendChild(tbody);
         let container = document.getElementById('catalogStatsContainer');
