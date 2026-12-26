@@ -1,6 +1,6 @@
 {
   "total_pages": 73,
-  "total_images": 4459,
+  "total_images": 4496,
   "sections": {
     "Regno": {
       "total_catalogati": 4331,
@@ -24,10 +24,10 @@
           "datario_pct": 100.0
         },
         "Onde": {
-          "total_catalogati": 1733,
-          "images_present": 109,
-          "images_pct": 6.3,
-          "datario_present": 1732,
+          "total_catalogati": 1734,
+          "images_present": 140,
+          "images_pct": 8.1,
+          "datario_present": 1733,
           "datario_pct": 99.9
         }
       },
@@ -98,6 +98,6 @@
   "total_targhette": 4378,
   "total_localita": 51,
   "total_datari": 881,
-  "total_onde": 1747,
+  "total_onde": 1748,
   "total_barre": 66
 }
