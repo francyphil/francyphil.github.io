@@ -1,6 +1,6 @@
 {
   "total_pages": 73,
-  "total_images": 4509,
+  "total_images": 4510,
   "sections": {
     "Regno": {
       "total_catalogati": 4331,
@@ -25,8 +25,8 @@
         },
         "Onde": {
           "total_catalogati": 1735,
-          "images_present": 153,
-          "images_pct": 8.8,
+          "images_present": 154,
+          "images_pct": 8.9,
           "datario_present": 1734,
           "datario_pct": 99.9
         }
