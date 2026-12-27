@@ -161,7 +161,23 @@ def compute_section_stats(root_dir: Path, folder: str, json_filename: str, image
 
         if found:
             images_present += 1
-        if found or str(item.get("Datario") or "").strip():
+        link_datario = str(item.get("linkDatario") or "").strip()
+        datario_image_present = False
+        if link_datario:
+            datario_path = Path(link_datario)
+            datario_stem = datario_path.stem
+            datario_suffix = datario_path.suffix
+            datario_folders = {
+                "regno": root_dir / "regno" / "imgDatariRegno",
+                "triestea": root_dir / "triestea" / "imgDatariTriestea",
+                "colonie/libia": root_dir / "colonie" / "libia" / "imgDatariLibia",
+            }
+            datario_folder = datario_folders[Path(folder).as_posix()]
+            datario_image_present = any(
+                (datario_folder / f"{datario_stem}_{variant}{datario_suffix}").is_file()
+                for variant in ("circle", "square")
+            )
+        if datario_image_present or str(item.get("Datario") or "").strip():
             datario_present += 1
     pct = round((images_present / total) * 100, 1) if total > 0 else 0.0
     datario_pct = round((datario_present / total) * 100, 1) if total > 0 else 0.0
