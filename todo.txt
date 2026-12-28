@@ -19,6 +19,7 @@ MIGLIORIE
 Migliorare gestione da cellulare non è semplice
 - rivedere grafici, ho aggiunto le barre, le onde i continui etc,, nn sono cosi sicuro che sia la visualizzazione MIGLIORIE
  
+ Rivedere 3222
  
 
 PRIMA DELLA PUBBLICAZIONE
