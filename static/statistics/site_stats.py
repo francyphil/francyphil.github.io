@@ -214,17 +214,9 @@ def compute_linked_catalog_stats(
             if link:
                 image_paths.append(root_dir / "triestea" / "imgOnde" / link)
         elif section_name == "Libia":
-            ufficio = str(item.get("Targhetta Ufficio") or "").strip()
-            if ufficio:
-                extra = str(item.get("extra") or "").strip()
-                extra_part = f"_{extra}" if extra else ""
-                image_paths.append(
-                    root_dir
-                    / "colonie"
-                    / "libia"
-                    / "img"
-                    / f"prev_tripoli_{ufficio}{extra_part}.jpeg"
-                )
+            link = (item.get("linkImgTarghetta") or "").strip()
+            if link:
+                image_paths.append(root_dir / "colonie" / "libia" / "img" / link)
 
         image_present = any(path.is_file() for path in image_paths)
         if image_present:

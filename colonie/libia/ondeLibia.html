@@ -114,7 +114,8 @@
           return "imgDatariLibia/" + circleName;
         },
         getImgPath: function(r) {
-          return "img/prev_tripoli_" + r["Targhetta Ufficio"] + ((r["extra"]) ? ("_" + (r["extra"]).toString().trim()) : "") + ".jpeg";
+          var link = (r["linkImgTarghetta"] || "").trim();
+          return link ? "img/" + link : "";
         },
         customCell: function(td, campo, val, r) {
           if (campo === "Denominazione ufficio") {

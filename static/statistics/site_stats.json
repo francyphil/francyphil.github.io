@@ -1,6 +1,6 @@
 {
   "total_pages": 73,
-  "total_images": 4511,
+  "total_images": 4513,
   "sections": {
     "Regno": {
       "total_catalogati": 4331,
@@ -80,15 +80,15 @@
         },
         "Barre": {
           "total_catalogati": 1,
-          "images_present": 0,
-          "images_pct": 0.0,
+          "images_present": 1,
+          "images_pct": 100.0,
           "datario_present": 1,
           "datario_pct": 100.0
         },
         "Onde": {
           "total_catalogati": 6,
-          "images_present": 0,
-          "images_pct": 0.0,
+          "images_present": 1,
+          "images_pct": 16.7,
           "datario_present": 6,
           "datario_pct": 100.0
         }
