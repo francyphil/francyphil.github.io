@@ -2714,10 +2714,10 @@
     "linkTarghetta": "",
     "Anno": 1928,
     "Località": "Milano",
-    "Denominazione ufficio": "Corrispondenze Centro A",
-    "Denominazione ufficio breve": "CorCentroA",
-    "Datario": "",
-    "linkDatario": ""
+    "Denominazione ufficio": "Corrispondenze Centro P",
+    "Denominazione ufficio breve": "CorCentroP",
+    "Datario": "D1",
+    "linkDatario": "Milano_CorCentroP_D1.jpeg"
   },
   {
     "Ornaghi 1992": 1523,
@@ -2908,8 +2908,8 @@
     "Località": "Milano",
     "Denominazione ufficio": "Ferrovia",
     "Denominazione ufficio breve": "Ferr",
-    "Datario": "",
-    "linkDatario": ""
+    "Datario": "D11",
+    "linkDatario": "Milano_Ferr_D11.jpeg"
   },
   {
     "Ornaghi 1992": 1877,

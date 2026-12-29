@@ -6,15 +6,15 @@
       "total_catalogati": 4331,
       "images_present": 3981,
       "images_pct": 91.9,
-      "datario_present": 3927,
-      "datario_pct": 90.7,
+      "datario_present": 3962,
+      "datario_pct": 91.5,
       "catalogs": {
         "Targhette": {
           "total_catalogati": 4331,
           "images_present": 3981,
           "images_pct": 91.9,
-          "datario_present": 3927,
-          "datario_pct": 90.7
+          "datario_present": 3962,
+          "datario_pct": 91.5
         },
         "Barre": {
           "total_catalogati": 65,
@@ -97,7 +97,7 @@
   },
   "total_targhette": 4378,
   "total_localita": 51,
-  "total_datari": 881,
+  "total_datari": 882,
   "total_onde": 1749,
   "total_barre": 66
 }
